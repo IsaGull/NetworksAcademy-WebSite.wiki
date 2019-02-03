@@ -4,4 +4,4 @@ This web application facilitates and speed up academic processes such as course 
 
 Pictures
 
-
+![Home page](https://user-images.githubusercontent.com/47294854/52178492-2be65000-27c7-11e9-8064-3c82fdf2d96c.png)
